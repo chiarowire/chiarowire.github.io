@@ -18,7 +18,7 @@ Meta Muse, Meta's AI agent, is now rolling out inside Instagram DMs. Since Novem
 
 ## What happened with Meta Muse on Instagram
 
-Muse is Meta's AI agent. An agent is an AI that can do tasks for you, not just answer questions, and Muse already had its own standalone app. Now it also shows up in Instagram, as a conversation in your DMs, according to [TechCrunch](https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms/), [Engadget](https://www.engadget.com/2326663/meta-is-bringing-muse-to-instagram/) and [MacRumors](https://www.macrumors.com/2026/11/24/meta-muse-instagram-dms/).
+Muse is Meta's AI agent. An agent is an AI that can do tasks for you, not just answer questions ([what is an AI agent?](../what-is-an-ai-agent/)), and Muse already had its own standalone app. Now it also shows up in Instagram, as a conversation in your DMs, according to [TechCrunch](https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms/), [Engadget](https://www.engadget.com/2326663/meta-is-bringing-muse-to-instagram/) and [MacRumors](https://www.macrumors.com/2026/11/24/meta-muse-instagram-dms/).
 
 Here's what the reports say it can do inside Instagram:
 

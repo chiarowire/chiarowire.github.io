@@ -53,7 +53,7 @@ If you don't pay for a Google AI plan, or you don't use a Mac, nothing changes f
 
 If you do, Gemini on Mac can now do more than answer questions. It can carry out a multi-step job across several apps while you keep working on something else. The catch is that you still need to check what it did, and approve the important steps. An AI that misreads a form can put the wrong thing in the wrong box. (Our explainer on [how ChatGPT works](../how-does-chatgpt-work/) covers why AI tools sometimes get things confidently wrong.)
 
-Google isn't first here. TechCrunch notes that OpenAI, Anthropic and Meta already offer agent features in their desktop apps, and calls Google "a little late to the game." An "agent" is simply an AI that takes actions for you instead of only chatting.
+Google isn't first here. TechCrunch notes that OpenAI, Anthropic and Meta already offer agent features in their desktop apps, and calls Google "a little late to the game." An "agent" is simply an AI that takes actions for you instead of only chatting. (More in our explainer: [what is an AI agent?](../what-is-an-ai-agent/))
 
 ## Is it worth caring about?
 
