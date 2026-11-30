@@ -41,7 +41,7 @@ Apple says these figures assume ideal conditions. Real-world results vary with h
 
 ## Heat is the battery's biggest enemy
 
-Use is one thing that wears a battery down. Temperature is the other. Apple's [battery performance page](https://www.apple.com/batteries/maximizing-performance/) says its phones, tablets and watches are most comfortable between 62° and 72°F (16° to 22°C), and that heat above 95°F (35°C) can permanently reduce battery capacity. Charging while it's hot can do extra damage.
+Use is one thing that wears a battery down. Temperature is the other. Apple's [battery performance page](https://www.apple.com/batteries/maximizing-performance/) says its phones, tablets and watches are most comfortable between 62° and 72°F (16° to 22°C), and that heat above 95°F (35°C) can permanently reduce battery capacity. Charging while it's hot can do extra damage. For where that heat comes from and what your phone does about it, see [why your phone gets hot](../why-does-my-phone-get-hot/).
 
 Cold works differently. It can make your battery drain faster in the moment, but Apple says the effect is temporary and the battery goes back to normal once it warms up.
 
