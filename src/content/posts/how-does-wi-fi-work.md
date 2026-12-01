@@ -30,7 +30,7 @@ Wi-Fi is radio, like a car radio but two-way and much faster. Routers talk on a 
 
 | Band | What to know |
 |---|---|
-| 2.4 GHz | The oldest band. Bluetooth uses it too, along with many other gadgets, so it gets crowded. |
+| 2.4 GHz | The oldest band. [Bluetooth](../how-does-bluetooth-work/) uses it too, along with many other gadgets, so it gets crowded. |
 | 5 GHz | Apple says interference is "less of a concern" here than on 2.4 GHz. |
 | 6 GHz | The newest band, used by Wi-Fi 6E and Wi-Fi 7. It needs a newer router and device. |
 
