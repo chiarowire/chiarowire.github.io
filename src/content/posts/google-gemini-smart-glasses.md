@@ -82,7 +82,7 @@ If you're curious where photos from gadgets like these end up, our post on [wher
 
 - **It matters most to people who already lean on Gemini or Google Maps and Translate**, and to anyone who wants hands-free help while walking, traveling or cooking.
 - **It matters less if you're happy with your phone**, or if a camera on your glasses doesn't sit right with you or the people around you.
-- **The bigger picture:** the big tech companies all want their AI assistant to be the one you talk to all day. Apple is reworking Siri (see our [Siri AI waitlist](../siri-ai-waitlist/) post), and Google is putting Gemini in cars and now in glasses. Where that assistant lives is turning into the real contest.
+- **The bigger picture:** the big tech companies all want their AI assistant to be the one you talk to all day. Apple is reworking Siri (see our [Siri AI waitlist](../siri-ai-waitlist/) post), and Google is putting Gemini in cars and now in glasses, and Meta has a pocket gadget for its Muse agent, the [Muse Charm](../meta-muse-charm/). Where that assistant lives is turning into the real contest.
 
 ## What's next
 

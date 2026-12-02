@@ -46,6 +46,8 @@ TechCrunch lists examples like turning a recipe video into a grocery list, turni
 - **It matters to privacy-minded people too.** An agent that reads your posts and messages is a bigger step than a chatbot you type questions into. Meta's approval rule and the "forget" option are worth knowing about before you link accounts.
 - **The bigger picture:** AI agents are moving into the apps people already use. OpenAI built [ChatGPT Wallet](../chatgpt-wallet/) so agents can shop for you, Gemini can [work inside apps on a Mac](../gemini-mac-computer-use/), and [Google AI Mode now connects to Wallet](../google-ai-mode-wallet-drive/). If you're curious why these tools can understand a messy request at all, our explainer on [how ChatGPT works](../how-does-chatgpt-work/) covers the basics.
 
+Meta has since put a dedicated Muse gadget on sale too: see our post on the [$299 Muse Charm](../meta-muse-charm/).
+
 Like any AI tool, Muse can get things wrong, so it's worth checking a grocery list or itinerary before you rely on it.
 
 Sources: [TechCrunch (Nov 24, 2026)](https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms/), [Engadget (Nov 24, 2026)](https://www.engadget.com/2326663/meta-is-bringing-muse-to-instagram/) and [MacRumors (Nov 24, 2026)](https://www.macrumors.com/2026/11/24/meta-muse-instagram-dms/).
