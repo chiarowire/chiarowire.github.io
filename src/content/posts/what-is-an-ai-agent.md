@@ -51,7 +51,7 @@ Some agents work through connections a company built in, like a link to your ema
 You may already have one on a phone or computer you own. Recent examples we've covered:
 
 - **On a Mac.** Google's Gemini app can now [use your Mac apps for you](../gemini-mac-computer-use/), working in a separate background window, according to [Google's announcement](https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac/). It's US-only, in English, and needs a paid Google AI plan.
-- **At checkout.** OpenAI's [ChatGPT Wallet](../chatgpt-wallet/) lets its agents, called dots, pick items and pay for them, but only after you review and approve each purchase, [TechCrunch reports](https://techcrunch.com/2026/11/13/chatgpts-new-wallet-lets-ai-agents-shop-and-check-out-for-you/). For now it's limited to some ChatGPT Pro subscribers in the US.
+- **At checkout.** OpenAI's [ChatGPT Wallet](../chatgpt-wallet/) lets its agents, called dots, pick items and pay for them, but only after you review and approve each purchase, [TechCrunch reports](https://techcrunch.com/2026/11/13/chatgpts-new-wallet-lets-ai-agents-shop-and-check-out-for-you/). It started with ChatGPT Pro subscribers in the US, and OpenAI has since [opened dots to Plus users](../chatgpt-dots-plus/), with Wallet still US-only.
 - **In your DMs.** Meta has put its [Muse agent inside Instagram messages](../meta-muse-instagram-dms/).
 - **In ChatGPT itself.** OpenAI is folding its task-doing Work tab into the main app, as we explained in our post on the [ChatGPT Chat and Work merge](../chatgpt-chat-work-merge/).
 

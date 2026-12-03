@@ -40,7 +40,7 @@ OpenAI says you keep your card's usual rewards and protections, including the ab
 
 ## What it means for you
 
-If you don't pay for ChatGPT Pro, nothing changes yet. This launch is deliberately small. American Express told CNBC that OpenAI can widen it later, since ChatGPT has more than 1.2 billion weekly users.
+If you don't pay for ChatGPT Pro, nothing changes yet. This launch is deliberately small. (Update: OpenAI has since [brought dots and Wallet to ChatGPT Plus](../chatgpt-dots-plus/), with Wallet still US-only.) American Express told CNBC that OpenAI can widen it later, since ChatGPT has more than 1.2 billion weekly users.
 
 If you do get access, the main thing to know is that the AI can do the legwork, but it can't spend your money without you. Every purchase still waits for your approval.
 
