@@ -86,6 +86,6 @@ If you're curious where photos from gadgets like these end up, our post on [wher
 
 ## What's next
 
-Google says the glasses go on sale in stores and online on December 10, 2026, in the US and South Korea. It hasn't named other countries or dates.
+Google says the glasses go on sale in stores and online on December 10, 2026, in the US and South Korea. It hasn't named other countries or dates. Update: in December, Google said the glasses will use its new voice model, [Gemini 4 Live](../gemini-4-live-translate/).
 
 Sources for this post: Google's announcement, ["See our intelligent eyewear lineup and pre-order your pair"](https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-collections-pre-order) (November 12, 2026), and Samsung's newsroom post, ["Samsung Brings Galaxy Ecosystem Into Everyday Eyewear"](https://news.samsung.com/uk/samsung-brings-galaxy-ecosystem-into-everyday-eyewear) (July 22, 2026).
