@@ -57,7 +57,7 @@ Anthropic also says apps like Adobe, Atlassian, Box and Notion can now open insi
 
 - **If you already use Claude for work**, this matters most to you. Small jobs like a trip budget, a sign-up tracker or a project timeline can now stay in one place.
 - **If you live in Excel or Google Sheets**, Anthropic itself says Sheets is basic for now. It isn't trying to replace a full spreadsheet app yet.
-- **If you don't use Claude at all**, the trend is the story. AI companies are moving from chat windows into the everyday office tools people use all day. TechCrunch notes OpenAI and Meta have made similar moves. Expect more of this from every big AI company.
+- **If you don't use Claude at all**, the trend is the story. AI companies are moving from chat windows into the everyday office tools people use all day. TechCrunch notes OpenAI and Meta have made similar moves. Expect more of this from every big AI company. Claude itself has since reached the wrist, with a [Claude Apple Watch app](../claude-apple-watch-app/).
 
 One reminder: like any chatbot, Claude can get things wrong, and that includes formulas. Anthropic shows each change Claude makes, which helps, but it's worth checking the numbers before you rely on them. If you're curious why AI makes confident mistakes, our [ChatGPT explainer](../how-does-chatgpt-work/) covers how these tools produce answers.
 
