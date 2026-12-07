@@ -45,7 +45,7 @@ Use is one thing that wears a battery down. Temperature is the other. Apple's [b
 
 Cold works differently. It can make your battery drain faster in the moment, but Apple says the effect is temporary and the battery goes back to normal once it warms up.
 
-This is also why your phone sometimes pauses charging at 80%. Apple's batteries charge quickly to about 80% and then slow down, and software may hold off on charging past 80% when the battery is too warm. A feature called Optimized Battery Charging also learns your routine and may wait to finish charging until shortly before you usually unplug.
+This is also why your phone sometimes pauses charging at 80%. Apple's batteries charge quickly to about 80% and then slow down, and software may hold off on charging past 80% when the battery is too warm. A feature called Optimized Battery Charging also learns your routine and may wait to finish charging until shortly before you usually unplug. If you've just set up a new phone, we show where these charging options live in [new phone settings worth checking first](../new-phone-settings-to-change-first/).
 
 ## What the Battery Health number means
 
