@@ -3,7 +3,7 @@ title: "What Are Smart Glasses? What They Do and Can't Do Yet"
 description: "What are smart glasses? Normal-looking frames hiding a camera, speakers, an AI assistant and sometimes a small screen. What they do and their limits."
 slug: what-are-smart-glasses
 kind: news
-pubDate: 2026-12-05
+pubDate: 2026-12-08
 cluster: hardware
 keywords:
   - what are smart glasses
@@ -11,10 +11,8 @@ keywords:
   - ai glasses
   - smart glasses with display
   - will smart glasses replace phones
-draft: true
+draft: false
 ---
-
-<!-- Publish note (Isagi, 2026-12-05). 1) Video pairing: Ostro's video on smart glasses (working title "Smart Glasses: Is This What Comes After the Phone?") is planned for Tue Dec 29, 2026. Follow "Video pairing" in queue/README.md: embed it only if it's in the channel's public feed today; otherwise publish with no embed. 2) No prices in this post on purpose. Don't add any, and don't add rumored products. 3) Delete this note once done. -->
 
 What are smart glasses? They're glasses that look close to a normal pair but hide a camera, microphones, small speakers and a battery in the frames. You talk to a built-in AI assistant, take photos, hear music and calls, and on some models read messages on a tiny screen inside the lens. Most of them work alongside your phone, not instead of it.
 

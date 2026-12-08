@@ -38,7 +38,7 @@ TechCrunch compares it to a Tamagotchi and says it's about the size and shape of
 
 ## What it means for you
 
-- **It's a phone-free way to use an AI agent.** You need a phone with the Muse app to set it up, but after that the Charm has its own 5G connection, so it can work when your phone stays in your bag. Bluetooth lets it connect to earbuds and smart glasses, CNBC reports. (Curious how that link works? See [how Bluetooth works](../how-does-bluetooth-work/).)
+- **It's a phone-free way to use an AI agent.** You need a phone with the Muse app to set it up, but after that the Charm has its own 5G connection, so it can work when your phone stays in your bag. Bluetooth lets it connect to earbuds and [smart glasses](../what-are-smart-glasses/), CNBC reports. (Curious how that link works? See [how Bluetooth works](../how-does-bluetooth-work/).)
 - **Budget for the plan later.** The first year of Verizon service is included. After that you'll need a paid plan, and Meta hasn't listed what that costs.
 - **It has cameras and microphones.** Meta says you control both. According to CNBC, Meta says they "will not be always-on and will not proactively record." That's Meta's own description, so it's worth reading the privacy settings when you set one up.
 - **It can spend money.** Buying things is one of the listed features, so it's worth knowing how purchases get approved before you link a payment method. On Instagram, Meta has said Muse doesn't act without your OK.
