@@ -61,7 +61,7 @@ Every bit of audio these models produce carries SynthID, Google's invisible wate
 *Our take:* yes, if you use voice with your phone, and especially if you use Translate.
 
 - **It matters most to people who speak to their AI rather than type**, and to anyone who relies on translation for travel, work or family.
-- **It matters less if you mostly type into Gemini.** This update is about voice. Google's text model news this month was [Gemini 4 Neon](../gemini-4-neon/).
+- **It matters less if you mostly type into Gemini.** This update is about voice. Google's text model news this month was [Gemini 4 Neon](../gemini-4-neon/). Its image news was [Nano Banana 3](../nano-banana-3/).
 - **The bigger picture:** Google is putting the same voice assistant in your phone, your car ([Gemini on CarPlay](../gemini-carplay/)) and your glasses. A faster voice is what makes that feel usable anywhere.
 
 The speed and quality figures above are Google's own measurements. Independent testing may come out differently.

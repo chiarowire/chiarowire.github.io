@@ -37,7 +37,7 @@ Here's what both outlets report is changing:
 
 **If you mostly scroll:** the main change is in what Instagram chooses to show you. Recommendations are the posts Instagram suggests from accounts you don't follow. That's where realistic AI content without a label should now show up less. If you want to know how those picks get made in the first place, our explainer on [how the YouTube algorithm works](../how-does-the-youtube-algorithm-work/) covers the same basic idea.
 
-**You may see more labels.** You might spot "AI content" on some posts and "Captured with a camera" on others. A label is a hint, not a guarantee. Meta itself says its system "can make mistakes" and can miss content that should be labeled, per Engadget.
+**You may see more labels.** You might spot "AI content" on some posts and "Captured with a camera" on others. A label is a hint, not a guarantee. Some AI tools also tag their own images: Google says pictures made with its new [Nano Banana 3](../nano-banana-3/) image model carry an invisible watermark. Meta itself says its system "can make mistakes" and can miss content that should be labeled, per Engadget.
 
 **If you post:** the reports say the rule targets realistic AI content that isn't disclosed. Engadget adds that photos touched up with AI editing tools can also set off the warning. If that happens, you can add the label or ask for a review.
 
