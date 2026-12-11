@@ -64,7 +64,7 @@ Google says it's "rolling out globally," so it may take some time to reach your 
 - **It's part of a busy few weeks for Google's AI.** Google also released [Gemini 4 Neon](../gemini-4-neon/) and faster voice chat with [Gemini 4 Live](../gemini-4-live-translate/). Nano Banana 3 is the image side of the same push.
 - **The quality claims are Google's own.** Independent testing may come out differently, and AI images can still get small details wrong.
 
-If you've wondered how these tools understand your requests in the first place, our explainers on [how ChatGPT works](../how-does-chatgpt-work/) and [why GPUs are used for AI](../why-are-gpus-used-for-ai/) cover the basics.
+If you've wondered how these tools understand your requests in the first place, our explainers on [how ChatGPT works](../how-does-chatgpt-work/) and [why GPUs are used for AI](../why-are-gpus-used-for-ai/) cover the basics. OpenAI is pushing its image tool in a different direction: ChatGPT Images now lets US users [order custom gifts printed with their designs](../chatgpt-images-custom-gifts/).
 
 ## What's next
 
