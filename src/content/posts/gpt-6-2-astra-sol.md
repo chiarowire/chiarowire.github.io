@@ -56,6 +56,8 @@ OpenAI says both models came with "tighter safeguards" for risky cybersecurity r
 - **If you mostly use the regular Chat tab or the free version,** nothing in OpenAI's announcement changes for you today.
 - **If you use other chatbots,** the bigger picture is a familiar one. Every few weeks, one of the big companies ships a model that's a bit better and a bit cheaper to run. Google just did the same with [Gemini 4 Neon](../gemini-4-neon/), and Anthropic did it with [Claude Fable 5.2](../claude-fable-5-2/). That competition is how better AI tends to reach more people over time.
 
+(Update: OpenAI has since released [GPT-6.3 Astra](../gpt-6-3-astra/), which replaces GPT-6.2 Astra as its top model.)
+
 OpenAI has been busy in ChatGPT generally, too. Just days before this, it started letting AI agents [shop for you with ChatGPT Wallet](../chatgpt-wallet/).
 
 ### Sources
