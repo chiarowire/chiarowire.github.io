@@ -69,6 +69,8 @@ Whether HomeView is good is a question for reviewers once it ships. What's clear
 - **December:** Apple Home Collection accessories start arriving, with more in early 2027, per Apple.
 - **Later:** Apple says Canadian French support for Siri AI comes in a free update.
 
+*Update: the December HomeView 27.3 software adds AI apps like ChatGPT and Claude. See [Apple HomeView gets ChatGPT and Claude](../homeview-chatgpt-claude-gemini/).*
+
 Curious what's actually behind "Siri AI"? It's built on the same kind of language model we explain in [how ChatGPT works](../how-does-chatgpt-work/). And everything HomeView does with its servers rides on the network we break down in [how the internet works](../how-does-the-internet-work/). More Apple hardware news, including the [M6 MacBook Pro and iMac](../m6-macbook-pro-imac/), is in [Hardware](../topics/hardware/).
 
 ### Sources
