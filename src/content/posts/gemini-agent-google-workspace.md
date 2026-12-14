@@ -40,7 +40,7 @@ Google describes two kinds of minis. Personal minis help with one person's own r
 
 **If you use a personal Gmail account:** this rollout isn't for you yet. Google says a personal agent for consumers is coming "soon," but it hasn't shared details or a date.
 
-**If you've used AI agents elsewhere:** this is the same trend reaching the office. Google's Gemini app can already [work in your Mac apps for you](../gemini-mac-computer-use/), and OpenAI has been building task-doing features into ChatGPT, like its [dots agents](../chatgpt-dots-plus/) and the [Chat and Work merge](../chatgpt-chat-work-merge/).
+**If you've used AI agents elsewhere:** this is the same trend reaching the office. Google's Gemini app can already [work in your Mac apps for you](../gemini-mac-computer-use/), and OpenAI has been building task-doing features into ChatGPT, like its [dots agents](../chatgpt-dots-plus/) and the [Chat and Work merge](../chatgpt-chat-work-merge/). Anthropic's [Claude Duet](../claude-duet/), which watches your email and calendar for tasks, has also dropped its waitlist.
 
 One detail stands out: a Google work tool that lets companies pick AI models from Anthropic and OpenAI, two of Google's main rivals in AI. For workers, that mostly happens behind the scenes. Your admin chooses the model, and you just see Gemini.
 
