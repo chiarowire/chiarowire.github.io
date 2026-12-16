@@ -61,7 +61,7 @@ Google says it's "rolling out globally," so it may take some time to reach your 
 *Our take:* yes, if you already use Gemini or Google Search to make or touch up images. It's less important if you never use AI image tools.
 
 - **It matters most to casual creators.** Precise edits and transparent backgrounds are the kind of features that used to need real design skills.
-- **It's part of a busy few weeks for Google's AI.** Google also released [Gemini 4 Neon](../gemini-4-neon/) and faster voice chat with [Gemini 4 Live](../gemini-4-live-translate/). Nano Banana 3 is the image side of the same push.
+- **It's part of a busy few weeks for Google's AI.** Google also released [Gemini 4 Neon](../gemini-4-neon/) and faster voice chat with [Gemini 4 Live](../gemini-4-live-translate/). Nano Banana 3 is the image side of the same push. A week later came the music side: [Lyria 4](../google-lyria-4/), which turns a hummed melody into a song.
 - **The quality claims are Google's own.** Independent testing may come out differently, and AI images can still get small details wrong.
 
 If you've wondered how these tools understand your requests in the first place, our explainers on [how ChatGPT works](../how-does-chatgpt-work/) and [why GPUs are used for AI](../why-are-gpus-used-for-ai/) cover the basics. OpenAI is pushing its image tool in a different direction: ChatGPT Images now lets US users [order custom gifts printed with their designs](../chatgpt-images-custom-gifts/).
