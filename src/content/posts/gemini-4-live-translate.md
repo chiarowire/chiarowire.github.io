@@ -70,4 +70,6 @@ The speed and quality figures above are Google's own measurements. Independent t
 
 Google says Search Live's visual results roll out globally over the coming weeks, Meet translation is coming to eligible Workspace subscribers, and both models are coming to Gemini for business through Google's developer tools. Google's glasses go on sale December 10, 2026.
 
+*Update:* Google has since released a follow-up voice model, covered in [Gemini Live 1: What Google's Voice AI Update Changes](../gemini-live-1/).
+
 Source for this post: Google's announcement, ["Introducing Gemini 4 Live and Gemini 4 Live Translate"](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/) (December 2, 2026).
