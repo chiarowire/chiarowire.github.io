@@ -45,7 +45,7 @@ This is the same idea behind [AI agents](../what-is-an-ai-agent/): an assistant 
 
 Most voice assistants take turns, like a walkie-talkie: you speak, it waits until you stop, then it answers. Google calls Duplex 1 its first "full-duplex" model, meaning it works more like a phone call between two people. Google says it can "see, listen, and talk at the same time", so you can interrupt it, think out loud, or say "mm-hm" without it stopping to start over.
 
-Google's examples include pressure-testing a rough pitch out loud, debating an idea while it pushes back, and sharing your screen for live feedback. It also showed Duplex watching a drawing take shape and changing its guesses as it talked. Again, that's for developers today. Google's post doesn't say when or whether Duplex will reach the Gemini app.
+Google's examples include pressure-testing a rough pitch out loud, debating an idea while it pushes back, and sharing your screen for live feedback. It also showed Duplex watching a drawing take shape and changing its guesses as it talked. Again, that's for developers today. Google's post doesn't say when or whether Duplex will reach the Gemini app. (OpenAI brought a similar listen-and-talk model to the ChatGPT app two days later: see [ChatGPT Live Video: What GPT-Live-1.2 Changes](../chatgpt-live-video-gpt-live-1-2/).)
 
 ## What it means for you
 
