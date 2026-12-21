@@ -3,7 +3,7 @@ title: "How Do Self-Driving Cars See the Road? Explained"
 description: "How do self-driving cars see? Lasers, cameras and radar build a 3D picture, a detailed map says where the car is, and AI predicts what everyone does next."
 slug: how-do-self-driving-cars-see
 kind: news
-pubDate: 2026-12-05
+pubDate: 2026-12-21
 cluster: ai-explained
 keywords:
   - how do self-driving cars see
@@ -11,10 +11,8 @@ keywords:
   - what is lidar
   - how do robotaxis work
   - lidar vs radar vs cameras
-draft: true
+draft: false
 ---
-
-<!-- Publish note (Isagi, 2026-12-05). 1) Video pairing: Ostro's video on driverless cars is planned for Fri Jan 1, 2027 and may move. Follow "Video pairing" in queue/README.md: embed it only if it's in the channel's public feed today; otherwise publish with no embed. 2) No city counts, mileage totals, safety statistics, crashes, investigations or lawsuits in this post, on purpose: those change fast and some carry legal risk. Don't add any. 3) Delete this note once done. -->
 
 How do self-driving cars see the road? They combine three kinds of sensors: lidar (lasers that measure distance), cameras and radar. Together these build a live 3D picture of everything around the car. A detailed map tells the car exactly where it is, and AI software predicts what other drivers, cyclists and people on foot will do next, then picks a safe path.
 
