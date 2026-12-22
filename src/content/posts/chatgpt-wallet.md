@@ -44,7 +44,7 @@ If you don't pay for ChatGPT Pro, nothing changes yet. This launch is deliberate
 
 If you do get access, the main thing to know is that the AI can do the legwork, but it can't spend your money without you. Every purchase still waits for your approval.
 
-It also won't work everywhere. Some stores block AI agents from their sites. CNBC reports that Amazon doesn't let AI agents buy on its platform and that United Airlines said it will block agents from booking tickets. OpenAI has published guidance to help stores that want to accept agent shopping.
+It also won't work everywhere. Some stores block AI agents from their sites. CNBC reports that Amazon doesn't let AI agents buy on its platform and that United Airlines said it will block agents from booking tickets. (Update: Amazon has since let one outside assistant, [Instinct, show Amazon product picks](../amazon-instinct-ai-shopping/), though checkout stays on Amazon.) OpenAI has published guidance to help stores that want to accept agent shopping.
 
 ## Is it worth caring about?
 
