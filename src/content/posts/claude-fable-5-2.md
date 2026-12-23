@@ -47,7 +47,7 @@ If you use Claude on a paid plan, Fable 5.2 should already be in the model picke
 
 Anthropic itself doesn't pitch Fable for everything. In CNBC's report, Anthropic's Dianne Penn said Fable is aimed at power users and complex technical work, while Claude Opus 5.5, released in September, is better for everyday tasks. MacRumors notes Anthropic suggests starting with Opus 5.5 for most work and switching to Fable for harder requests.
 
-If you're on the free plan, Anthropic hasn't listed Fable 5.2 for you.
+If you're on the free plan, Anthropic hasn't listed Fable 5.2 for you. (Update: since December 21, free accounts default to the newer [Claude Sonnet 5.6](../claude-opus-sonnet-5-6/).)
 
 ## Is it worth caring about?
 

@@ -70,7 +70,7 @@ If your workplace uses a Claude Team plan, Duet turns on for Team accounts on De
 
 Our take, which is opinion: it matters most to people who already pay for Claude and live in their inbox and calendar, since that's where Duet looks for work. For everyone else, it's a clear sign of where AI assistants are heading: away from chat boxes you have to open, and toward helpers that watch your apps and act on their own.
 
-Duet isn't the only one. Google is pushing in the same direction with [Gemini Agent for Workspace](../gemini-agent-google-workspace/) and [Gemini computer use on Mac](../gemini-mac-computer-use/). Anthropic has also been adding to Claude itself lately, from [Sheets and Whiteboards](../claude-sheets-whiteboards/) to a [Claude Apple Watch app](../claude-apple-watch-app/).
+Duet isn't the only one. Google is pushing in the same direction with [Gemini Agent for Workspace](../gemini-agent-google-workspace/) and [Gemini computer use on Mac](../gemini-mac-computer-use/). Anthropic has also been adding to Claude itself lately, from [Sheets and Whiteboards](../claude-sheets-whiteboards/) to a [Claude Apple Watch app](../claude-apple-watch-app/), and Duet now runs on the new [Claude Opus 5.6 and Sonnet 5.6](../claude-opus-sonnet-5-6/) models.
 
 The trade-off with any agent like this is the same: the more apps you connect and the more you let it do alone, the more useful it can be, and the more it can act without you looking. Which balance suits you is your call. (This is context, not a recommendation to sign up.)
 
