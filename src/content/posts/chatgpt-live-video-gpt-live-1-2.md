@@ -58,7 +58,7 @@ OpenAI is upfront about limits, too. It says the model may miss quick movements,
 *Our take:* it matters most to people who already talk to ChatGPT instead of typing.
 
 - **It matters to paid ChatGPT users on phones**, who get the new model and live video without doing anything.
-- **It matters less if you mostly type.** This update is about voice and camera.
+- **It matters less if you mostly type.** This update is about voice and camera. (A few days later, OpenAI also added [sound generation](../chatgpt-sound-generation/) to projects you build in ChatGPT.)
 - **The bigger picture:** Google shipped a similar update days earlier ([Gemini Live 1](../gemini-live-1/)), and OpenAI recently showed ChatGPT working your Mac by voice with [Skydive](../chatgpt-skydive-mac/). Both companies are betting you'll want an assistant you talk to and show things to, not just type at.
 
 OpenAI also says GPT-Live-1.2 beat or tied other models on most of the voice and video tests it ran. Those are OpenAI's own results, and independent testing may come out differently.
