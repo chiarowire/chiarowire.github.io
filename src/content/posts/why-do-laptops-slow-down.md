@@ -3,7 +3,7 @@ title: "Why Do Laptops Slow Down Over Time? The Real Reasons"
 description: "Why do laptops slow down over time? Startup apps, a full drive, too much open at once and heavier software. What Microsoft and Apple say is going on."
 slug: why-do-laptops-slow-down
 kind: news
-pubDate: 2026-12-05
+pubDate: 2026-12-25
 cluster: hardware
 keywords:
   - why do laptops slow down over time
@@ -11,10 +11,8 @@ keywords:
   - why is my computer slow
   - does a full hard drive slow down a computer
   - startup apps slowing computer
-draft: true
+draft: false
 ---
-
-<!-- Publish note (Isagi, 2026-12-05). 1) Video pairing: Ostro's video on this topic (working title "Why Your Laptop Gets Slower") is planned for Fri Jan 8, 2027, and may move. Follow "Video pairing" in queue/README.md: embed it only if it's in the channel's public feed today; otherwise publish with no embed. 2) Everything here comes from Microsoft's and Apple's help pages, opened Dec 5, 2026. Keep it informational: don't add product picks, cleaner apps or "buy a new one" advice. 3) Delete this note once done. -->
 
 Why do laptops slow down over time? Mostly not because the chip wears out. The usual causes are software piling up: more apps that launch at startup and keep running in the background, a drive that's nearly full, too many apps and tabs open at once, and newer software asking more of older hardware. Microsoft and Apple both list these in their own help pages.
 

@@ -51,7 +51,7 @@ This is also why your phone sometimes pauses charging at 80%. Apple's batteries 
 
 On an iPhone, Settings shows a "Maximum Capacity" percentage. Apple says it measures your battery's capacity compared with when it was new. At 100%, it holds what it did on day one. At 85%, a full charge holds about 85% as much, so you get fewer hours between charges.
 
-There's a second effect that matters more for some people. As a battery ages, it also gets worse at delivering quick bursts of power. Apple's support page explains that an aged battery may not keep up with a sudden demand, so the phone can shut itself off to protect its parts, even when the screen says there's charge left. To prevent repeat shutdowns, iOS may then limit peak performance, which can mean slower app launches or lower speaker volume. Apple says this kicks in only after an unexpected shutdown has happened on a battery in that state.
+There's a second effect that matters more for some people. As a battery ages, it also gets worse at delivering quick bursts of power. Apple's support page explains that an aged battery may not keep up with a sudden demand, so the phone can shut itself off to protect its parts, even when the screen says there's charge left. To prevent repeat shutdowns, iOS may then limit peak performance, which can mean slower app launches or lower speaker volume. Apple says this kicks in only after an unexpected shutdown has happened on a battery in that state. (Laptops tend to slow down for different reasons, mostly software; see [why laptops slow down over time](../why-do-laptops-slow-down/).)
 
 ## What it means for you
 

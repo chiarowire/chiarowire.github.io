@@ -63,7 +63,7 @@ Think of shipping furniture in numbered boxes. The boxes can ride different truc
 5. If your photo crosses an ocean, it probably goes under it. According to the US Congressional Research Service, undersea cables carry about **99% of transoceanic digital communications** ([CRS](https://www.everycrsreport.com/reports/R47648.html)).
 6. At the data center, the packets are put back in order and a server writes your photo onto storage drives.
 
-When you open the photo on your laptop, the whole trip runs in reverse. We follow that trip in much more detail in [how the internet works](../how-does-the-internet-work/).
+When you open the photo on your laptop, the whole trip runs in reverse. We follow that trip in much more detail in [how the internet works](../how-does-the-internet-work/). And if your laptop's drive is filling up with photos, a nearly full drive is one of the reasons [laptops slow down over time](../why-do-laptops-slow-down/).
 
 ## Why do cloud photos almost never get lost?
 
