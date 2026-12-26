@@ -3,7 +3,7 @@ title: "How Does Noise Cancelling Work? What It Can't Block"
 description: "How do noise-cancelling headphones work? Tiny mics hear the noise and the speaker plays its opposite. Why engine hum fades but sudden sounds get through."
 slug: how-does-noise-cancelling-work
 kind: news
-pubDate: 2026-12-05
+pubDate: 2026-12-26
 cluster: hardware
 keywords:
   - how does noise cancelling work
@@ -11,10 +11,8 @@ keywords:
   - active noise cancellation explained
   - why can i still hear voices with noise cancelling
   - what is transparency mode
-draft: true
+draft: false
 ---
-
-<!-- Publish note (Isagi, 2026-12-05). 1) Video pairing: Ostro's video on noise-cancelling headphones is a stretch slot, planned for about Mon Jan 12, 2027, and may move or not happen. Follow "Video pairing" in queue/README.md: embed it only if it's in the channel's public feed today; otherwise publish with no embed. 2) No product picks, prices or rankings: keep it an explainer. 3) Delete this note once done. -->
 
 How does noise cancelling work? Tiny microphones on your headphones listen to the sound around you, and the headphones play back the opposite sound wave at the same moment. When the two meet, they cancel each other out. It works best on steady, low sounds like an engine's hum, and less well on sudden, higher-pitched ones.
 

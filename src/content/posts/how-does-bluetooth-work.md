@@ -68,6 +68,7 @@ Apple's [headphones article](https://support.apple.com/en-us/102217) explains th
 - **Stutters usually aren't a broken device.** Distance, walls, metal and a crowded 2.4 GHz band are the common causes.
 - **Flat sound on calls is normal.** The microphone mode trades audio quality for two-way talk.
 - **Pairing is a one-time step.** After that, the devices find each other on their own.
+- **Noise cancelling is a separate feature.** It happens inside the earbuds, not over the Bluetooth link. Here's [how noise cancelling works](../how-does-noise-cancelling-work/).
 - **Bluetooth and Wi-Fi are different jobs.** One links gadgets to each other. The other links them to the internet, which we cover in [how the internet works](../how-does-the-internet-work/).
 
 ## Is it worth caring about?
