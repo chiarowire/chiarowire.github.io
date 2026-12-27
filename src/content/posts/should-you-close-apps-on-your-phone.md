@@ -3,7 +3,7 @@ title: "Should You Close Apps on Your Phone? Usually, No"
 description: "Should you close apps on your phone to save battery? Apple says to close an app only if it's frozen. Here's why, and how Android handles apps for you."
 slug: should-you-close-apps-on-your-phone
 kind: news
-pubDate: 2026-12-05
+pubDate: 2026-12-27
 cluster: hardware
 keywords:
   - should you close apps on your phone
@@ -11,10 +11,8 @@ keywords:
   - should i close apps on iphone
   - do background apps drain battery
   - force close apps android
-draft: true
+draft: false
 ---
-
-<!-- Publish note (Isagi, 2026-12-05). 1) Video pairing: Ostro's video on this topic is planned for after Jan 19, 2027 and may come later. Follow "Video pairing" in queue/README.md: embed it only if it's in the channel's public feed today; otherwise publish with no embed (the likely case). 2) Delete this note once done. -->
 
 Should you close apps on your phone? Usually, no. Apple says you should close an app "only if it's unresponsive," and that closing all your apps doesn't improve your iPhone's overall performance. Android manages its own memory too, closing background apps by itself when it needs the room. Closing them by hand can even make your phone a little slower.
 

@@ -45,7 +45,7 @@ Dated:
 (none)
 
 Slow-news days, top first (queued 2026-12-05, ordered to follow Ostro's planned video dates):
-1. `should-you-close-apps-on-your-phone` (video planned after Jan 19)
+(none)
 
 Held (never publish these; they wait for Alex's go-ahead naming the post, and only Isagi moves
 them into the list above):

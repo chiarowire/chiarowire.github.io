@@ -57,7 +57,7 @@ There's a second effect that matters more for some people. As a battery ages, it
 
 - **Shorter battery life on an older phone is normal.** It's chemistry, not a sign something broke.
 - **Slowdowns and surprise shutdowns can be battery-related.** On iPhone, the Battery Health screen says when performance management has turned on.
-- **Where you leave your phone matters.** A hot car or a sunny dashboard does more harm than how often you plug in.
+- **Where you leave your phone matters.** A hot car or a sunny dashboard does more harm than how often you plug in. (Closing apps by hand, on the other hand, generally doesn't save battery: see [should you close apps on your phone?](../should-you-close-apps-on-your-phone/))
 
 ## Is it worth caring about?
 
