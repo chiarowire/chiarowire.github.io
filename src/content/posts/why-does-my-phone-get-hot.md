@@ -29,7 +29,7 @@ The harder the phone works, the more heat it makes. Apple's [iPhone temperature 
 | Setting up a new phone | It downloads apps and settings all at once |
 | Restoring from a backup | Lots of data is copied and processed |
 | Installing a software update | Big updates keep the chip busy for a while |
-| Wireless charging | Moving power into the battery gives off some heat |
+| Wireless charging | Moving power into the battery gives off some heat ([how wireless charging works](../how-does-wireless-charging-work/)) |
 | Games, camera apps and graphics-heavy apps | They push the chip hard for long stretches |
 | Streaming high-quality video | The screen, chip and connection all stay busy |
 
