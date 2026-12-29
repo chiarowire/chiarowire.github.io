@@ -40,7 +40,7 @@ Our read: because each one covers the others' weak spots. Cameras see color and 
 
 ## How a self-driving car knows where it is
 
-Your phone's map app finds you with GPS. Waymo says GPS "can lose signal strength," so its cars don't rely mainly on it.
+Your phone's map app finds you with [GPS](../how-does-gps-work-on-your-phone/). Waymo says GPS "can lose signal strength," so its cars don't rely mainly on it.
 
 Instead, before Waymo's cars drive in a new area, the company maps it in fine detail: lane markers, stop signs, curbs and crosswalks. While driving, the car compares that map with what its sensors see right now, which lets it work out exactly where it is.
 
