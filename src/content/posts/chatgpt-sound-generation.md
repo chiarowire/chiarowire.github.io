@@ -55,7 +55,7 @@ If you're curious how one AI can now handle text, pictures and sound, our [ChatG
 
 ## How it fits with the other AI news
 
-December has been a busy month for ChatGPT. OpenAI released [GPT-6.3 Astra](../gpt-6-3-astra/) on December 11, which handles audio and video directly, and then upgraded ChatGPT's live video chat. Google and Anthropic have shipped updates of their own, like [Claude Opus 5.6 and Sonnet 5.6](../claude-opus-sonnet-5-6/) earlier this week. Sound is the latest piece: AI assistants are turning into one place where you can make a whole project, start to finish.
+December has been a busy month for ChatGPT. OpenAI released [GPT-6.3 Astra](../gpt-6-3-astra/) on December 11, which handles audio and video directly, and then upgraded ChatGPT's live video chat. Google and Anthropic have shipped updates of their own, like [Claude Opus 5.6 and Sonnet 5.6](../claude-opus-sonnet-5-6/) earlier this week. Sound is the latest piece: AI assistants are turning into one place where you can make a whole project, start to finish. Days later, Codex Cloud added [live iPhone app previews](../chatgpt-iphone-app-previews/), another step in that direction.
 
 ## Is it worth caring about?
 
