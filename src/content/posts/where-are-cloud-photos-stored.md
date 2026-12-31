@@ -129,7 +129,7 @@ That "storage full" warning isn't random. The free tiers are small:
 | Google (Gmail, Drive and Photos share it) | 15GB ([Google](https://support.google.com/googleone/answer/9312312)) |
 | Apple iCloud | 5GB ([Apple](https://support.apple.com/en-us/108047)) |
 
-Fill that up and you either clean up or start paying rent. Because that's what the cloud is: renting space on someone else's computers.
+Fill that up and you either clean up or start paying rent. Because that's what the cloud is: renting space on someone else's computers. (If it's your phone that's full rather than your cloud account, see [why your phone storage fills up](../why-is-my-phone-storage-full/).)
 
 ## The short version
 
