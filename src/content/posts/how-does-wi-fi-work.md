@@ -66,6 +66,6 @@ The catch is that both ends need to support it. You need a Wi-Fi 6E or Wi-Fi 7 r
 
 ## Is it worth caring about?
 
-Our take: knowing the basics matters most to people with bigger homes, thick walls or a router tucked in a cabinet, and to anyone who has ever paid for a faster plan and seen no difference. For everyone else, it's handy to know that "the internet is slow" and "the Wi-Fi is weak" are two different problems.
+Our take: knowing the basics matters most to people with bigger homes, thick walls or a router tucked in a cabinet, and to anyone who has ever paid for a faster plan and seen no difference. For everyone else, it's handy to know that "the internet is slow" and "the Wi-Fi is weak" are two different problems. The same goes for cellular: if your iPhone shows SOS in the corner, that's about your carrier's signal, not your Wi-Fi, as we explain in [why your iPhone says SOS](../why-does-my-iphone-say-sos/).
 
 Wi-Fi is the first hop on a long trip. To follow the rest of it, read [how the internet works](../how-does-the-internet-work/), then see [where your cloud photos are stored](../where-are-cloud-photos-stored/) when they reach the other end. More explainers like this live in [The Internet & You](../topics/internet-and-you/).
