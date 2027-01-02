@@ -53,7 +53,7 @@ Apple's troubleshooting page lists the usual reasons, and most are ordinary:
 
 Apple's support page suggests these steps, in roughly this order ([Apple Support](https://support.apple.com/en-us/120000)):
 
-1. Turn Airplane Mode on for at least 15 seconds, then turn it off, so the phone tries to reconnect.
+1. Turn Airplane Mode on for at least 15 seconds, then turn it off, so the phone tries to reconnect. (More on [what Airplane Mode does](../what-does-airplane-mode-do/).)
 2. Restart the iPhone.
 3. Update to the latest version of iOS.
 4. Check for a carrier settings update (connect to Wi-Fi, then look in Settings, General, About).
